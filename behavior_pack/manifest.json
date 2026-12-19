@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "OVERGEARED: WORLD OF SATISFY",
+    "description": "A lightweight solo RPG foundation for Minecraft Bedrock 1.21.x",
+    "uuid": "2c0d6a9a-5d63-4f4b-a5e7-8a6f9c2b1101",
+    "version": [0, 1, 0],
+    "min_engine_version": [1, 21, 0]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "b8f03e31-49d1-4b19-bf30-3a2a7d4c2202",
+      "version": [0, 1, 0]
+    }
+  ]
+}
